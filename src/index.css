@@ -1,0 +1,57 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+Tamil:wght@400;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "DM Sans", "Noto Sans Tamil", sans-serif;
+  --font-display: "Newsreader", "Noto Sans Tamil", serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    margin: 0;
+    background: #f3ead7;
+    font-family: "DM Sans", "Noto Sans Tamil", sans-serif;
+  }
+
+  ::selection {
+    color: #f7f0e2;
+    background: #b7682c;
+  }
+}
+
+@layer components {
+  .font-display {
+    font-family: "Newsreader", "Noto Sans Tamil", serif;
+  }
+
+  .eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    font-size: 0.625rem;
+    font-weight: 800;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+  }
+
+  .eyebrow::before {
+    width: 2.25rem;
+    height: 1px;
+    content: "";
+    background: #b7682c;
+  }
+
+  .hide-scrollbar {
+    scrollbar-width: none;
+  }
+
+  .hide-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+}

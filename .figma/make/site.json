@@ -1,0 +1,11 @@
+{
+  "title": "A Traditional Tamil Cafe Menu",
+  "description": "Explore a traditional Tamil café menu featuring regional favorites, with marketing ideas to help café owners attract customers and grow their business.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
