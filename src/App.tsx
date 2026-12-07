@@ -122,8 +122,8 @@ export default function App() {
               <p className="text-[10px] font-semibold uppercase tracking-[0.14em] text-[#f6edda]/55">Breakfast from 7:00 · Lunch till 3:30</p>
             </div>
           </div>
-          <div className="relative h-[460px] lg:h-full">
-            <img src={heroImage} alt="Ghee dosa with sambar, chutneys and filter coffee on a banana leaf" className="h-full w-full object-cover" />
+          <div className="relative h-[420px] sm:h-[500px] lg:h-[550px] lg:self-center">
+            <img src={heroImage} alt="Ghee dosa with sambar, chutneys and filter coffee on a banana leaf" className="h-full w-full object-cover object-[center_52%]" />
             <div className="absolute inset-0 bg-gradient-to-b from-[#183d2c]/50 via-transparent to-[#183d2c]/35 lg:bg-gradient-to-r lg:from-[#183d2c] lg:via-[#183d2c]/5 lg:to-transparent" />
             <div className="absolute bottom-7 right-7 max-w-[220px] border-l border-[#f7efdf]/50 pl-4 text-[#f7efdf]">
               <p className="font-display text-2xl italic">No shortcuts.</p>
