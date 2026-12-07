@@ -13,7 +13,7 @@
 
 ---
 
-## 📖 Overview
+##  Overview
 
 **Pachai** is a modern café website concept inspired by the authentic flavours, traditions, and food culture of Tamil Nadu.
 
@@ -21,7 +21,7 @@ The project brings together traditional South Indian culinary identity and conte
 
 Inspired by the philosophy of slow-ground batters, recipes passed down through generations, and authentic filter coffee, Pachai aims to communicate warmth, simplicity, and cultural heritage through its visual identity and user interface.
 
-## ✨ Features
+##  Features
 
 - **Modern UI/UX:** A visually immersive interface with a clean, editorial-inspired layout.
 - **Tamil Cultural Identity:** Design elements inspired by South Indian food, traditions, and café culture.
@@ -30,7 +30,7 @@ Inspired by the philosophy of slow-ground batters, recipes passed down through g
 - **Visual Storytelling:** Carefully selected food imagery, typography, and colour palettes.
 - **Café Experience:** Dedicated sections highlighting the brand story, food philosophy, and menu.
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 | Technology | Purpose |
 |---|---|
@@ -43,7 +43,7 @@ Inspired by the philosophy of slow-ground batters, recipes passed down through g
 | Git & GitHub | Version control and source code management |
 | Vercel | Website hosting and deployment |
 
-## 🎨 Design & Development
+##  Design & Development
 
 The website was designed and developed using **Figma Make**, combining AI-assisted development with frontend design concepts.
 
@@ -56,7 +56,7 @@ The development process involved:
 - Refining the interface for a consistent user experience across screen sizes.
 - Using GitHub for source code management and Vercel for deployment.
 
-## 🎨 Visual Identity
+##  Visual Identity
 
 The visual direction of Pachai is inspired by traditional Tamil food culture.
 
@@ -67,7 +67,7 @@ The visual direction of Pachai is inspired by traditional Tamil food culture.
 - Editorial-style typography — creating a refined café identity.
 - South Indian food photography — reinforcing authenticity and cultural connection.
 
-## 🚀 Deployment
+##  Deployment
 
 The project is deployed using **Vercel** and connected to its GitHub repository for continuous deployment.
 
@@ -76,7 +76,7 @@ https://pachai-ten.vercel.app/
 
 Changes pushed to the connected production branch can automatically trigger a new deployment.
 
-## 💻 Run Locally
+##  Run Locally
 
 To run the project on your local machine:
 
@@ -108,7 +108,7 @@ npm run dev
 
 Visit the localhost URL displayed in your terminal.
 
-## 📁 Project Structure
+##  Project Structure
 
 ```text
 Pachai/
@@ -120,7 +120,7 @@ Pachai/
 └── README.md        # Project documentation
 ```
 
-## 🌱 Project Goals
+##  Project Goals
 
 Pachai explores how modern frontend development and AI-assisted design tools can be used to create meaningful digital experiences rooted in cultural identity.
 
