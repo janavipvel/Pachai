@@ -128,8 +128,4 @@ It demonstrates the integration of UI/UX design, frontend development, version c
 
 ---
 
-<p align="center">
-  <strong>Made with creativity and a love for Tamil food culture. </strong>
-  <br />
-  <sub>PACHAI — Saapadu with Soul.</sub>
-</p>
+
