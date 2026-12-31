@@ -127,4 +127,3 @@ Pachai explores how modern frontend development and AI-assisted design tools can
 It demonstrates the integration of UI/UX design, frontend development, version control, and cloud deployment in a single project.
 
 ---
-
